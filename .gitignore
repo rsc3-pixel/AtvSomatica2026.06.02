@@ -1,0 +1,5 @@
+# Executáveis compilados
+*.exe
+
+# Arquivos de dados binários gerados em tempo de execução
+*.dat
